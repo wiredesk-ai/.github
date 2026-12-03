@@ -30,4 +30,4 @@
 
 Create a workspace at [wiredesk.ai](https://wiredesk.ai), then make an API key under **Developers → API keys**.
 
-Questions: [admin@wiredesk.ai](mailto:admin@wiredesk.ai)
+Questions: [support@wiredesk.ai](mailto:support@wiredesk.ai)
